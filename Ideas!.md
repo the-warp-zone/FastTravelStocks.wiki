@@ -8,7 +8,6 @@ Idea's we are having:
 
 **Games**
 * Dates
-* Price of game
 * Price of stock
 * Choose a date range for a larger game list
 
