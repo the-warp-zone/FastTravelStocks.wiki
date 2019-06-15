@@ -10,9 +10,13 @@ Idea's we are having:
 * Dates
 * Price of game
 * Price of stock
+* Choose a date range for a larger game list
 
 **News**
 * News that is at the same time as a release date
+* Choose a date range for news on game
+* Google News Api: https://newsapi.org/s/google-news-api
+
 
 **Chart.Js**
 * https://www.chartjs.org/
@@ -23,4 +27,9 @@ Idea's we are having:
 * https://material-ui.com/
 * How to - https://medium.com/codingthesmartway-com-blog/getting-started-with-material-ui-for-react-material-design-for-react-364b2688b555
 
-
+**Random**
+* Wiki page link for each game
+* Wiki page for publisher as well
+* Amazon affiliate links on game title
+* RobinHood (or something else) to buy the stock
+ 
