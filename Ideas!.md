@@ -15,6 +15,7 @@ Idea's we are having:
 * News that is at the same time as a release date
 * Choose a date range for news on game
 * Google News Api: https://newsapi.org/s/google-news-api
+* contextual web search https://rapidapi.com/contextualwebsearch/api/web-search?endpoint=5b8644c1e4b09cbc25b00140
 
 
 **Chart.Js**
