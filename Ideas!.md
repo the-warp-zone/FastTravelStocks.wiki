@@ -19,6 +19,7 @@ Idea's we are having:
 
 **Chart.Js**
 * https://www.chartjs.org/
+* https://www.alphavantage.co/ api calls
 * Tooltip
 * weekly stock price, 20 years worth 
 * * Price, Release Date, and other? (extra's should be easy to do)
