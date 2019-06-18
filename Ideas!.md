@@ -20,7 +20,10 @@ Idea's we are having:
 **Chart.Js**
 * https://www.chartjs.org/
 * Tooltip
+* weekly stock price, 20 years worth 
 * * Price, Release Date, and other? (extra's should be easy to do)
+
+
 
 **Material Ui**
 * https://material-ui.com/
